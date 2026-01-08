@@ -1,0 +1,129 @@
+{
+  "" : {
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfiles-primary.dia",
+    "emit-module-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfiles-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfiles-primary-emit-module.dia",
+    "pch" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfiles-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfiles-primary.swiftdeps"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/ClaudeProfilesApp.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfilesApp.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfilesApp.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfilesApp.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfilesApp.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfilesApp.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfilesApp.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfilesApp.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ClaudeProfilesApp~partial.swiftmodule"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/DesignSystem/TacticalColors.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalColors.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalColors.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalColors.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalColors.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalColors.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalColors.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalColors.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalColors~partial.swiftmodule"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/DesignSystem/TacticalComponents.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalComponents.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalComponents.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalComponents.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalComponents.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalComponents.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalComponents.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalComponents.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalComponents~partial.swiftmodule"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/DesignSystem/TacticalTypography.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalTypography.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalTypography.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalTypography.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalTypography.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalTypography.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalTypography.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalTypography.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/TacticalTypography~partial.swiftmodule"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/Models/Models.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/Models.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/Models.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/Models.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/Models.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/Models.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/Models~partial.swiftmodule"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/Utils/ProfileManager.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ProfileManager.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ProfileManager.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ProfileManager.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ProfileManager.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ProfileManager.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ProfileManager.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ProfileManager.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ProfileManager~partial.swiftmodule"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/Views/CreateProfileSheet.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/CreateProfileSheet.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/CreateProfileSheet.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/CreateProfileSheet.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/CreateProfileSheet.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/CreateProfileSheet.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/CreateProfileSheet.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/CreateProfileSheet.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/CreateProfileSheet~partial.swiftmodule"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/Views/ErrorHandling.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ErrorHandling.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ErrorHandling.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ErrorHandling.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ErrorHandling.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ErrorHandling.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ErrorHandling.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ErrorHandling.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/ErrorHandling~partial.swiftmodule"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/Views/JSONEditorView.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/JSONEditorView.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/JSONEditorView.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/JSONEditorView.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/JSONEditorView.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/JSONEditorView.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/JSONEditorView.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/JSONEditorView.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/JSONEditorView~partial.swiftmodule"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/Views/MainView.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/MainView.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/MainView.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/MainView.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/MainView.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/MainView.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/MainView.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/MainView.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/MainView~partial.swiftmodule"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/Views/SettingsView.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  },
+  "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/build/Build/Intermediates.noindex/ClaudeProfiles.build/Debug/ClaudeProfiles.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

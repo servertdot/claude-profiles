@@ -1,0 +1,48 @@
+{
+  "source": "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/Views/ErrorHandling.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "ERROR",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "SAFE MODE",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 119
+        }
+      },
+      {
+        "comment": "",
+        "key": "Configuration recovery required",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 123
+        }
+      },
+      {
+        "comment": "",
+        "key": "The main configuration file (settings.json) is corrupted or invalid.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 136
+        }
+      },
+      {
+        "comment": "",
+        "key": "Path: %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 140
+        }
+      }
+    ]
+  },
+  "version": 1
+}

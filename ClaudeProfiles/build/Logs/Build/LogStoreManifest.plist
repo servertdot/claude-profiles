@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>12</integer>
+	<key>logs</key>
+	<dict>
+		<key>6A4AC535-F3F2-4C3E-BDC7-582E4BF7F742</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>6A4AC535-F3F2-4C3E-BDC7-582E4BF7F742.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>W</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>1</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>ClaudeProfiles project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>ClaudeProfiles</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project ClaudeProfiles with scheme ClaudeProfiles and configuration Debug</string>
+			<key>timeStartedRecording</key>
+			<real>789591561.47876596</real>
+			<key>timeStoppedRecording</key>
+			<real>789591564.45242798</real>
+			<key>title</key>
+			<string>Building project ClaudeProfiles with scheme ClaudeProfiles and configuration Debug</string>
+			<key>uniqueIdentifier</key>
+			<string>6A4AC535-F3F2-4C3E-BDC7-582E4BF7F742</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

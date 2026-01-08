@@ -1,0 +1,72 @@
+{
+  "source": "/Users/andrey/ideas_projects/claude-configs/ClaudeProfiles/ClaudeProfiles/Views/JSONEditorView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "PROFILE",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 60
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select profile...",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Changes Saved",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 308
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 309
+        }
+      },
+      {
+        "comment": "",
+        "key": "Revert Changes",
+        "location": {
+          "startingColumn": 13,
+          "startingLine": 327
+        }
+      },
+      {
+        "comment": "",
+        "key": "Revert",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 331
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 334
+        }
+      },
+      {
+        "comment": "",
+        "key": "Are you sure you want to revert to the last saved version? All unsaved changes will be lost.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 336
+        }
+      }
+    ]
+  },
+  "version": 1
+}
