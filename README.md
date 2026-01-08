@@ -1,7 +1,7 @@
 # Claude Profiles
 
 <p align="center">
-  <img src="ClaudeProfiles/Assets.xcassets/AppIcon.appiconset/icon_128x128.png" width="128" height="128" alt="Claude Profiles Icon">
+  <img src="ClaudeProfiles/ClaudeProfiles/Resources/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png" width="128" height="128" alt="Claude Profiles Icon">
 </p>
 
 <p align="center">
